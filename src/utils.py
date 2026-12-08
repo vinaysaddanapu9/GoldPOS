@@ -75,8 +75,10 @@ def set_window_size(root, max_width=1000, max_height=650):
     # Minimum size for small screens
     root.minsize(900, 550)
 
+'''
 def configure_main_window(root):
     set_window_size(root)
 
     root.resizable(True, True)
     root.title("GoldPOS v0.1.6")
+'''

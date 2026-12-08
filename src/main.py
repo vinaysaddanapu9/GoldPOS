@@ -8,7 +8,7 @@ from about import AboutTab
 from printer_manager import test_print, is_auto_clear_enabled
 from gold_calc_tab import GoldCalcTab
 from receipt_manager import get_next_receipt_number
-from utils import load_less_points, configure_main_window,ensure_config_exists
+from utils import load_less_points,ensure_config_exists
 import ctypes
 import os
 
@@ -208,11 +208,12 @@ icon_path = os.path.abspath("GoldPOS.ico")
 style = ttk.Style()
 style.theme_use("clam")
 
-root.title("GoldPOS v0.1.6")
+root.title("GoldPOS v0.1.6.1")
 root.iconbitmap(icon_path)
+root.geometry("520x680")
 
 root.configure(bg="#f8f5ef")
-configure_main_window(root)
+root.resizable(False, False)
 
 # Load tabs
 app = AppTabs(root)
@@ -232,7 +233,7 @@ tk.Label(
 #FOOTER
 footer = tk.Label(
     root,
-    text="GoldPOS v0.1.6 | Ready",
+    text="GoldPOS v0.1.6.1 | Ready",
     bd=1,
     relief=tk.SUNKEN,
     anchor="w",

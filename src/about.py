@@ -41,7 +41,7 @@ class AboutTab:
         # Version
         tk.Label(
             self.frame,
-            text="Version 0.1.6",
+            text="Version 0.1.6.1",
             font=("Segoe UI", 12, "bold"),
             fg="green"
         ).pack(pady=10)
